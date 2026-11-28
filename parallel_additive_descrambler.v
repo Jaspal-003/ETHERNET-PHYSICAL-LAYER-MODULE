@@ -15,19 +15,6 @@ module parallel_self_sync_desrambler
   reg [57:0] LFSR_REGISTER;
   reg [57:0] LFSR_LOAD_PACK;
   
-  reg LINK_DETECTED;
-  
-  localparam [65:0] LINK_PATTERN = 66'h2_1E_00_00_00_00_00_00_00;
-  
-  always@(*)
-    begin
-      if(RX_PACKET == LINK_PATTERN)
-        LINK_DETECTED = 1'b1;
-      else
-        LINK_DETECTED = 1'b0;
-      
-    end
-  
   assign RX_DATA_PACK = RX_PACKET[63:0];
   
   assign CMD_BITS = RX_PACKET[65:64];
