@@ -10,6 +10,10 @@
 * Same is the case of decoder and descrambler.
 
 * The individual and intermodule connections are in the below image
+
+# ARCHITECTURE OF PHYSICAL CODING SUBLAYER OF 10G BASE R ETHERNET
+<img width="766" height="637" alt="image" src="https://github.com/user-attachments/assets/246184b7-8bdf-4faa-aacd-1a140015a064" />
+
 # SCRAMBLER MODULE
 <img width="778" height="438" alt="SCRAMBLER_MODULE" src="https://github.com/user-attachments/assets/b318404b-2269-4181-9f89-79744cf44269" />
 
