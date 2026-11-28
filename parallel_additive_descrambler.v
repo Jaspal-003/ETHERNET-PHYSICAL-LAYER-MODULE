@@ -2,7 +2,7 @@ module parallel_self_sync_desrambler
   (
     input CLK,
     input ARESET,
-    input [65:0] SCRAMBLED_PACKET,
+    input [65:0] RX_PACKET,
     output [65:0] DESCRAMBLED_PACKET
   );
   
