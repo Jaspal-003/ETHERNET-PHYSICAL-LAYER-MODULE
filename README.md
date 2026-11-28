@@ -13,10 +13,8 @@
 
 # ARCHITECTURE OF PHYSICAL CODING SUBLAYER OF 10G BASE R ETHERNET
 
-* Below image depict the 10GBASE-R PCS relationship to the ISO/IEC Open Systems Interconnection
-(OSI) reference model and IEEE 802.3 Ethernet model
-
-<img width="766" height="637" alt="image" src="https://github.com/user-attachments/assets/246184b7-8bdf-4faa-aacd-1a140015a064" />
+* Below image depict the Architectural Positioning of 10 Gigabit ethernet
+<img width="706" height="522" alt="image" src="https://github.com/user-attachments/assets/c3769620-5102-40f8-b212-f153ad95ff0c" />
 
 * Below is the functional block diagram and architecture of the Ethernet Physical Coding Sublayer
 <img width="790" height="762" alt="image" src="https://github.com/user-attachments/assets/c2f14fbc-23ba-4e44-8a65-7eda70c06084" />
