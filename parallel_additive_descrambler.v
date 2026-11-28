@@ -27,8 +27,6 @@ module parallel_self_sync_desrambler
     begin
       if(ARESET)
         LFSR_REGISTER <= 58'h2F42401AAC0FFEE; // Seed Value
-      else if(LINK_DETECTED)
-        LFSR_REGISTER <= 58'h2F42401AAC0FFEE;
       else
         LFSR_REGISTER <= LFSR_LOAD_PACK;
     end
